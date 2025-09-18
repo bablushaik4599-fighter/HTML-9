@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buttons</title>
+    <link rel="stylesheet" href="button.css">
+</head>
+<body>
+    <!--buttons samples-->
+    <h1> Button Samples</h1>
+    <button type="button"></button>
+    <input type="submit" value="Submit">
+    <input type="reset" value="reset">
+    <br>
+    <input type="radio" name="gender" value="male">male
+    <br>
+    <input type="radio" name="gender" value="female">female
+    <br>
+    <!--if we add break<br> beside inputs then it shows vertically-->>
+    <input type="checkbox" name="cars" value="Suzuki">Suzuki
+    <input type="checkbox" name="cars" value="Toyota">Toyota
+    <input type="checkbox" name="cars" value="BMW">BMW
+    <input type="checkbox" name="cars" value="Benz">Benz
+    <input type="checkbox" name="cars" value="Audi">Audi
+    <!--logo button-->
+    
+    <br><input type="image" src="iaf.jpg" alt="Image button" width="100">
+    <br><button contenteditable="true">Edit here</button>
+</body>
+</html>
